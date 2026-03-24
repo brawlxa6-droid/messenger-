@@ -1,0 +1,12 @@
+/* Прямоугольники */
+.badge { padding: 4px 12px; border-radius: 6px; font-size: 10px; font-weight: 900; text-transform: uppercase; margin-left: 5px; }
+.b-creator { background: #0055ff; box-shadow: 0 0 15px rgba(0,85,255,0.5); }
+.b-mod { background: #15803d; }
+.b-helper { background: #eab308; color: #000; }
+
+/* Круги возле ника */
+.dot { width: 10px; height: 10px; border-radius: 50%; display: inline-block; margin-right: 8px; }
+.dot-mod { background: #2ecc71; box-shadow: 0 0 10px #2ecc71; }
+.dot-helper { background: #f1c40f; box-shadow: 0 0 10px #f1c40f; }
+
+.app-bar { padding: 15px; background: var(--card); border-bottom: 1px solid rgba(255,255,255,0.05); display: flex; justify-content: space-between; }

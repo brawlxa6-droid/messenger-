@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    <title>S-MSG ELITE</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="roles.css">
+    <link rel="stylesheet" href="animations.css">
+    <script src="https://cdn.pubnub.com/sdk/javascript/pubnub.7.2.2.min.js"></script>
+</head>
+<body>
+
+    <div id="splash" class="screen active splash-bg">
+        <h1 class="ani-fadeInOut">SAFITOV STUDIO</h1>
+    </div>
+
+    <div id="auth-screen" class="screen auth-bg">
+        <div class="glass-card ani-zoomIn">
+            <h2>ВХОД В S-MSG</h2>
+            <input type="text" id="nick" placeholder="Никнейм">
+            <input type="password" id="pass" placeholder="Пароль">
+            <button class="btn-main" onclick="auth.login()">ВОЙТИ</button>
+        </div>
+    </div>
+
+    <div id="main-screen" class="screen main-bg">
+        <div class="app-bar">
+            <div id="my-profile"></div>
+            <div class="online-tag">● ЭЛИТА</div>
+        </div>
+        <div id="chat-box" class="chat-area"></div>
+        <div class="input-panel">
+            <input type="text" id="m-input" placeholder="Написать...">
+            <button onclick="chat.send()">➤</button>
+        </div>
+    </div>
+
+    <script src="ui.js"></script>
+    <script src="auth.js"></script>
+    <script src="chat.js"></script>
+</body>
+</html>

@@ -1,0 +1,12 @@
+:root { --main: #0088cc; --bg: #050505; --card: rgba(255,255,255,0.03); }
+body { margin: 0; background: var(--bg); color: white; font-family: sans-serif; }
+.screen { display: none; height: 100vh; width: 100%; position: fixed; }
+.active { display: flex; flex-direction: column; }
+
+.glass-card { background: var(--card); padding: 40px; border-radius: 30px; border: 1px solid rgba(255,255,255,0.1); backdrop-filter: blur(20px); text-align: center; }
+input { width: 100%; padding: 15px; margin: 10px 0; border-radius: 15px; border: 1px solid #222; background: #000; color: #fff; outline: none; }
+.btn-main { width: 100%; padding: 15px; border-radius: 15px; background: var(--main); color: #fff; border: none; font-weight: bold; cursor: pointer; }
+
+.chat-area { flex: 1; overflow-y: auto; padding: 20px; display: flex; flex-direction: column; gap: 12px; }
+.msg-item { background: var(--card); padding: 12px; border-radius: 18px; border-bottom-left-radius: 4px; width: fit-content; max-width: 85%; }
+.input-panel { padding: 15px; display: flex; gap: 10px; background: rgba(0,0,0,0.5); backdrop-filter: blur(10px); }
